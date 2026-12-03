@@ -1,6 +1,6 @@
 # John Sabino
 
-**Defesa Cibernética (último período) · Python, automações e IA aplicada**
+**Defesa Cibernética (Gran Faculdade, conclusão em jun/2027) · Python, automações e IA aplicada**
 Aberto a estágio e vaga júnior em tecnologia, cibersegurança, IA e automação, remoto ou na região de Juazeiro/Petrolina.
 
 [LinkedIn](https://www.linkedin.com/in/john-sabino-dev/)
@@ -13,7 +13,7 @@ Escrevo APIs e automações em Python e JavaScript, uso IA como apoio ao desenvo
 
 ## Formação
 
-- Defesa Cibernética — Gran Faculdade (último período)
+- Defesa Cibernética — Gran Faculdade (conclusão prevista em junho de 2027)
 
 ## Projetos
 
